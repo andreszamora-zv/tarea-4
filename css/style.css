@@ -1,0 +1,374 @@
+/********** Template CSS **********/
+:root {
+    --primary: #3CB815;
+    --secondary: #F65005;
+    --light: #F7F8FC;
+    --dark: #111111;
+}
+
+
+/*** Section Header ***/
+.section-header {
+    position: relative;
+    padding-top: 25px;
+}
+
+.section-header::before {
+    position: absolute;
+    content: "";
+    width: 60px;
+    height: 2px;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+}
+
+.section-header::after {
+    position: absolute;
+    content: "";
+    width: 90px;
+    height: 2px;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--secondary);
+}
+
+.section-header.text-start::before,
+.section-header.text-start::after {
+    left: 0;
+    transform: translateX(0);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #333333;
+    font-weight: 500;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    color: #28a745;
+}
+
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.carousel-caption h1 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.carousel-caption p {
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.carousel-caption .btn {
+    padding: 10px 25px;
+    font-size: 16px;
+    border-radius: 30px;
+}
+
+
+.mejores-frutas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 10%;
+    background-color: #f9f9f9;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.mejores-frutas .frutas-imagen img {
+    width: 320px;
+    border-radius: 50%;
+}
+
+.mejores-frutas .frutas-texto {
+    width: 45%;
+    min-width: 300px;
+}
+
+.mejores-frutas h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.mejores-frutas p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.mejores-frutas a {
+    display: inline-block;
+    background: #28a745;
+    color: #ffffff;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.mejores-frutas a:hover {
+    background: #ff7f50;
+}
+
+
+.nos-caracteriza {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.nos-caracteriza .section-header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.nos-caracteriza .section-header p {
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 40px;
+}
+
+.caracteriza-contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.caracteriza-caja {
+    width: 300px;
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.caracteriza-caja:hover {
+    transform: translateY(-5px);
+    border-color: #28a745;
+}
+
+.caracteriza-caja img {
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+.caracteriza-caja h4 {
+    color: #28a745;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.caracteriza-caja p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.caracteriza-caja a {
+    background: #28a745;
+    color: #ffffff;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+
+.productos {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.productos .section-header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.productos .section-header p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #555555;
+}
+
+.categorias {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.categorias a {
+    display: inline-block;
+    background: #ffffff;
+    border: 1px solid #28a745;
+    color: #28a745;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 15px;
+}
+
+.categorias a:hover {
+    background: #28a745;
+    color: #ffffff;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.producto {
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    border-color: #28a745;
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.producto a {
+    font-weight: 600;
+    font-size: 16px;
+    color: #333333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.producto span {
+    color: #28a745;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.fincas {
+    background: #28a745;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 10%;
+}
+
+.fincas h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.fincas p {
+    max-width: 700px;
+    margin: 0 auto 25px auto;
+    font-size: 16px;
+}
+
+.fincas a {
+    background: #ff7f50;
+    color: #ffffff;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.fincas a:hover {
+    background: #ffffff;
+    color: #28a745;
+}
+
+
+.footer-foody {
+    background: #111111;
+    color: #cccccc;
+    padding: 60px 10%;
+}
+
+.footer-foody h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.footer-foody h1 span.text-secondary {
+    color: #ff7f50;
+}
+
+.footer-foody h4 {
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.footer-foody a {
+    color: #cccccc;
+    font-size: 15px;
+}
+
+.footer-foody a:hover {
+    color: #28a745;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+    .mejores-frutas {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .mejores-frutas .frutas-texto {
+        width: 80%;
+    }
+
+    .caracteriza-contenedor {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .categorias {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .fincas {
+        padding: 40px 8%;
+    }
+}
